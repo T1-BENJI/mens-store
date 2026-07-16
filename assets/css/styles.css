@@ -409,12 +409,40 @@ video {
 }
 
 @media (max-width: 992px) {
-  .colaboradores-galeria {
-    flex-wrap: wrap;
+
+  .btn-menu {
+    display: block;
   }
-  .colaboradores-galeria .col {
-    flex: 1 1 45%;
-    margin-bottom: 20px;
+
+  .nav-bar{
+    position: relative;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+
+    flex-direction: column;
+    text-align: center;
+
+    box-shadow: 0 5px 10px rgba(0,0,0,.15);
+
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .4s ease;
+  }
+
+  .nav-menu.mostrar-menu {
+    max-height: 500px;
+  }
+
+  .nav-menu-link {
+    display: block;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
   }
 }
 
